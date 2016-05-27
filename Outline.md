@@ -1,5 +1,7 @@
 An engineer walks up to an Etch machine and is about to begin a Wet Clean procedure. He first scans a QR code that corresponds to this procedure.
 
+
+New Procedure:
 [QR CODE]
 Etch: Wet Clean
 
